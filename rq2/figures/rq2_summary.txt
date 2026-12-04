@@ -1,0 +1,34 @@
+Part (i): median time [s], TSL vs TSL* (overhead)
+  ex1 first: TSL 0.030  TSL* 0.040  (+31.1%)
+  ex1 enum : TSL 0.030  TSL* 0.039  (+30.0%)
+  ex2 first: TSL 0.034  TSL* 0.045  (+32.4%)
+  ex2 enum : TSL 0.034  TSL* 0.044  (+32.8%)
+  ex3 first: TSL 0.033  TSL* 0.044  (+36.9%)
+  ex3 enum : TSL 0.032  TSL* 0.042  (+31.3%)
+  ex4 first: TSL 0.036  TSL* 0.047  (+30.6%)
+  ex4 enum : TSL 0.036  TSL* 0.047  (+30.6%)
+  ex5 first: TSL 0.041  TSL* 0.053  (+29.3%)
+  ex5 enum : TSL 0.041  TSL* 0.051  (+25.9%)
+  ex6 first: TSL 0.566  TSL* 0.581  (+2.7%)
+  ex6 enum : TSL 0.587  TSL* 0.579  (-1.2%)
+
+Part (ii): growth fits over k (factor per added entity; R^2 exp vs power)
+  crossings   ex1: first: x1.04 per entity, R2 exp 0.80 / pow 0.80 (exp), n=13; enum: x1.04 per entity, R2 exp 0.88 / pow 0.87 (exp), n=13; models: x1.08 per entity, R2 exp 0.28 / pow 0.48 (pow), n=13; first ratios t(k+1)/t(k): 1.05, 1.05, 1.04, 1.04
+  crossings   ex2: first: x1.13 per entity, R2 exp 0.91 / pow 0.84 (exp), n=13; enum: x1.14 per entity, R2 exp 0.89 / pow 0.81 (exp), n=13; models: x3.72 per entity, R2 exp 0.82 / pow 0.71 (exp), n=13; first ratios t(k+1)/t(k): 1.16, 1.08, 1.13, 1.15
+  crossings   ex3: first: x1.09 per entity, R2 exp 0.27 / pow 0.27 (exp), n=13; enum: x1.09 per entity, R2 exp 0.30 / pow 0.31 (pow), n=13; models: x1.22 per entity, R2 exp 0.19 / pow 0.20 (pow), n=13; first ratios t(k+1)/t(k): 1.00, 1.25, 1.04, 1.04
+  crossings   ex4: first: x1.16 per entity, R2 exp 0.98 / pow 0.96 (exp), n=13; enum: x1.16 per entity, R2 exp 1.00 / pow 0.95 (exp), n=13; models: x2.91 per entity, R2 exp 1.00 / pow 0.92 (exp), n=13; first ratios t(k+1)/t(k): 1.19, 1.18, 1.15, 1.16
+  crossings   ex6: first: x1.28 per entity, R2 exp 0.54 / pow 0.47 (exp), n=13; enum: x1.49 per entity, R2 exp 0.47 / pow 0.40 (exp), n=13; models: x4.17 per entity, R2 exp 0.49 / pow 0.45 (exp), n=13; first ratios t(k+1)/t(k): 1.03, 1.00, 2.04, 1.02
+  pedestrians ex1: first: x1.03 per entity, R2 exp 0.58 / pow 0.71 (pow), n=15; enum: x1.03 per entity, R2 exp 0.66 / pow 0.77 (pow), n=15; models: x1.82 per entity, R2 exp 0.50 / pow 0.71 (pow), n=15; first ratios t(k+1)/t(k): 1.09, 1.04, 0.98, 1.00
+  pedestrians ex2: first: x1.02 per entity, R2 exp 0.57 / pow 0.52 (exp), n=15; enum: x1.65 per entity, R2 exp 0.79 / pow 0.74 (exp), n=15; models: x9.70 per entity, R2 exp 0.83 / pow 0.91 (pow), n=15; first ratios t(k+1)/t(k): 1.02, 1.03, 1.03, 1.00
+  pedestrians ex3: first: x1.01 per entity, R2 exp 0.01 / pow 0.00 (exp), n=15; enum: x1.19 per entity, R2 exp 0.22 / pow 0.15 (exp), n=15; models: x6.14 per entity, R2 exp 0.42 / pow 0.36 (exp), n=15; first ratios t(k+1)/t(k): 1.02, 1.04, 0.79, 1.26
+  pedestrians ex4: first: x1.01 per entity, R2 exp 0.10 / pow 0.08 (exp), n=15; enum: x1.69 per entity, R2 exp 0.81 / pow 0.83 (pow), n=15; models: x8.13 per entity, R2 exp 0.73 / pow 0.90 (pow), n=15; first ratios t(k+1)/t(k): 1.04, 0.92, 1.06, 1.04
+  pedestrians ex6: first: x1.01 per entity, R2 exp 0.00 / pow 0.01 (pow), n=15; enum: x1.38 per entity, R2 exp 0.39 / pow 0.51 (pow), n=15; models: x3.16 per entity, R2 exp 0.43 / pow 0.58 (pow), n=15; first ratios t(k+1)/t(k): 1.98, 0.51, 2.10, 0.48
+  signals     ex2: first ratios t(k+1)/t(k): 1.28
+  signals     ex3: first ratios t(k+1)/t(k): 1.35
+  signals     ex4: first: x1.09 per entity, R2 exp 0.42 / pow 0.50 (pow), n=7; enum: x1.57 per entity, R2 exp 0.77 / pow 0.65 (exp), n=7; models: x126.32 per entity, R2 exp 0.95 / pow 0.90 (exp), n=7; first ratios t(k+1)/t(k): 1.22, 1.00
+  signals     ex6: first: x1.29 per entity, R2 exp 0.41 / pow 0.48 (pow), n=10; enum: x1.79 per entity, R2 exp 0.53 / pow 0.65 (pow), n=10; models: x4.62 per entity, R2 exp 0.46 / pow 0.66 (pow), n=10; first ratios t(k+1)/t(k): 2.00, 1.40, 0.98
+  combined    ex1: first: x1.05 per entity, R2 exp 0.62 / pow 0.78 (pow), n=10; enum: x1.05 per entity, R2 exp 0.82 / pow 0.76 (exp), n=10; models: x2.10 per entity, R2 exp 0.44 / pow 0.65 (pow), n=10; first ratios t(k+1)/t(k): 1.19, 1.02, 1.02
+  combined    ex2: first: x1.20 per entity, R2 exp 0.82 / pow 0.85 (pow), n=10; enum: x2.56 per entity, R2 exp 0.88 / pow 0.85 (exp), n=10; models: x15.20 per entity, R2 exp 0.69 / pow 0.87 (pow), n=10; first ratios t(k+1)/t(k): 1.33, 1.19, 1.08
+  combined    ex3: first: x1.22 per entity, R2 exp 0.32 / pow 0.35 (pow), n=10; enum: x1.92 per entity, R2 exp 0.78 / pow 0.86 (pow), n=10; models: x9.44 per entity, R2 exp 0.47 / pow 0.68 (pow), n=10; first ratios t(k+1)/t(k): 1.57, 1.05, 1.05
+  combined    ex4: first: x1.31 per entity, R2 exp 0.93 / pow 0.90 (exp), n=10; enum: x2.52 per entity, R2 exp 0.81 / pow 0.83 (pow), n=10; models: x10.36 per entity, R2 exp 0.51 / pow 0.71 (pow), n=10; first ratios t(k+1)/t(k): 1.18, 1.53, 1.22
+  combined    ex6: first: x1.83 per entity, R2 exp 0.84 / pow 0.78 (exp), n=10; enum: x2.10 per entity, R2 exp 0.75 / pow 0.87 (pow), n=10; models: x3.97 per entity, R2 exp 0.37 / pow 0.58 (pow), n=10; first ratios t(k+1)/t(k): 2.19, 1.34, 2.46

@@ -2,3 +2,7 @@
 !rules.lp
 !show.lp
 !horizon.lp
+!show_tslstar.lp
+!tslstar/*.lp
+!goals/*.lp
+!check/*.lp
